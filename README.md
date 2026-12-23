@@ -58,19 +58,15 @@ Toplam parametre: **109.386**
 Sonuçlar küçük farklarla donanıma ve kütüphane sürümüne göre değişebilir.
 
 ### Örnek görüntüler
-
-!\[Örnek görüntüler](ornek\_goruntuler.png)
+<img src="ornek_goruntuler.png" width="700">
 
 ### Eğitim grafikleri
-
-!\[Doğruluk](egitim\_dogruluk.png)
-!\[Kayıp](egitim\_kayip.png)
+<img src="egitim_dogruluk.png" width="450">
+<img src="egitim_kayip.png" width="450">
 
 ### Model tahminleri
-
-!\[Tahminler](tahminler.png)
-
-## Sorular ve Cevaplar
+<img src="tahminler.png" width="700">
+Sorular ve Cevaplar
 
 **1. Görüntüleri neden normalize ettiniz?**
 Piksel değerleri 0–255 arasındadır. 255'e bölerek 0–1 aralığına getirdim. Küçük ve benzer ölçekteki girdiler gradyanların dengeli kalmasını sağlar, böylece model daha hızlı ve kararlı öğrenir.
