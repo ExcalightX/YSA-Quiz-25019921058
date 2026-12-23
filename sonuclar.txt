@@ -1,0 +1,14 @@
+Epoch 1: accuracy=0.9208, loss=0.2750
+Epoch 2: accuracy=0.9650, loss=0.1156
+Epoch 3: accuracy=0.9761, loss=0.0795
+Epoch 4: accuracy=0.9822, loss=0.0587
+Epoch 5: accuracy=0.9867, loss=0.0450
+
+Test dogrulugu: 0.9765
+Test kaybi: 0.0791
+
+Test #6252: tahmin=6, gercek=6
+Test #4684: tahmin=2, gercek=2
+Test #1731: tahmin=3, gercek=3
+Test #4742: tahmin=7, gercek=7
+Test #4521: tahmin=2, gercek=2
