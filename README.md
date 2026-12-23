@@ -66,7 +66,8 @@ Sonuçlar küçük farklarla donanıma ve kütüphane sürümüne göre değişe
 
 ### Model tahminleri
 <img src="tahminler.png" width="700">
-Sorular ve Cevaplar
+
+##Sorular ve Cevaplar
 
 **1. Görüntüleri neden normalize ettiniz?**
 Piksel değerleri 0–255 arasındadır. 255'e bölerek 0–1 aralığına getirdim. Küçük ve benzer ölçekteki girdiler gradyanların dengeli kalmasını sağlar, böylece model daha hızlı ve kararlı öğrenir.
